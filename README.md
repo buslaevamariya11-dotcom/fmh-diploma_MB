@@ -71,7 +71,3 @@ Plan.md, Check.xlsx и Cases.xlsx содержат принятую ручную
 - [BUG-001: сообщение при неверных реквизитах](https://github.com/buslaevamariya11-dotcom/fmh-diploma_MB/issues/1).
 - [BUG-002: падение после выхода и пересоздания Activity](https://github.com/buslaevamariya11-dotcom/fmh-diploma_MB/issues/2).
 - [BUG-003: неверная дата создания новости](https://github.com/buslaevamariya11-dotcom/fmh-diploma_MB/issues/3).
-
-Отдельных баг-репортов Excel и каталога снимков в текущей версии нет. Вложения Allure входят в обязательный архив результатов. Доказательства принятого первого этапа доступны в истории коммита a549683.
-
-Тесты и Page Objects я написала для исходников этой сборки. Код дипломов других выпускников я не использовала.
