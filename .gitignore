@@ -48,6 +48,3 @@ captures/
 
 ### Gradle ###
 !gradle/wrapper/gradle-wrapper.jar
-# Submitted report
-!/allure-results.zip
-*.inspect.ndjson
