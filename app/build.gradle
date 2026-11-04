@@ -18,7 +18,7 @@ android {
         versionCode 14
         versionName "1.0.0"
 
-        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        testInstrumentationRunner "io.qameta.allure.android.runners.AllureAndroidJUnitRunner"
     }
 
     compileOptions {
@@ -96,4 +96,10 @@ dependencies {
     androidTestImplementation "androidx.test.espresso:espresso-contrib:3.7.0"
     androidTestImplementation "com.google.dagger:hilt-android-testing:$hilt_version"
     kaptAndroidTest "com.google.dagger:hilt-compiler:$hilt_version"
+}
+
+dependencies {
+ androidTestImplementation "io.qameta.allure:allure-kotlin-android:2.4.0"
+ androidTestImplementation "io.qameta.allure:allure-kotlin-junit4:2.4.0"
+ androidTestImplementation "androidx.test.uiautomator:uiautomator:2.3.0"
 }
