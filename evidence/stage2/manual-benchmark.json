@@ -1,0 +1,8 @@
+{
+  "case": "TC-001",
+  "startMonotonic": 434298.4024719,
+  "method": "Operator-driven UI via ADB, one trial; fresh unauthenticated activity",
+  "stopMonotonic": 434457.9840838,
+  "seconds": 159.582,
+  "result": "passed; home screen visually confirmed"
+}
