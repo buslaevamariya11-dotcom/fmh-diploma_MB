@@ -48,3 +48,17 @@ captures/
 
 ### Gradle ###
 !gradle/wrapper/gradle-wrapper.jar
+# Submitted report
+!/allure-results.zip
+*.inspect.ndjson
+
+# Local build caches and generated artifacts
+.kotlin/
+*.apk
+*.log
+
+# Bug reports and screenshots are maintained in GitHub Issues
+/Bugs.xlsx
+/Bugs.xls
+/Bugs.csv
+/evidence/
